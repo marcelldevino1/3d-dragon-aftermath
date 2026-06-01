@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,900;1,400&family=Inter:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #080606;
+  color: #f3f4f6;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Tekstur gradasi gelap sinematik */
+.vignette {
+  background: radial-gradient(circle, rgba(0,0,0,0) 40%, rgba(8,6,6,1) 100%);
+}
+
+/* Sembunyikan kursor bawaan browser secara total dan paksa */
+html, body, button, a, [role="button"] {
+  cursor: none !important;
+}
